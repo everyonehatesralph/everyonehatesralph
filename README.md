@@ -1,88 +1,71 @@
-# Everyone hates Ralph.<br>The software is fine.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" width="100%" alt="Everyone hates Ralph. A red pen crosses out hates and writes hires. Full-stack developer in the Philippines.">
+</picture>
 
-I'm Ralph Joshua, a student and full-stack developer in the Philippines. People learn English, file government documents and get invited to weddings with things I've helped build.
+<br><br>
 
-Right now I'm building an office for AI agents.
+I'm Ralph Joshua, a student and full-stack developer. People learn English, file government documents and get invited to weddings with things I've helped build. Right now I'm building an office for AI agents.
+
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ai-office-dark.svg">
+  <img src="./assets/ai-office-light.svg" width="100%" alt="AI Office. Orion plans, Nova builds, tests in Docker fail, Nova fixes them, they pass, Atlas and Vega review, Ralph signs, and it merges.">
+</picture>
 
 <br>
 
-## AI Office
+I give my agents a task on a real repository. Codex plans it, Claude Code writes it, Docker runs the tests with no network, and Codex reviews what Claude wrote. Nothing merges until I've read it and signed.
 
-Five agents with names, desks and job descriptions. I give them a task on a real repository and they work on it until it needs my approval. A task goes something like this:
-
-```diff
-  plan     Orion (Codex)
-  build    Nova (Claude Code)
-- test     failed, back to Nova
-  fix      Nova reads the failed run
-+ test     passed
-+ qa       Atlas (Codex)
-+ review   Vega (Codex)
-! approve  waiting for Ralph
-+ merge    one commit, as tested
-```
-
-Nova never reviews Nova's own work. Tests run in a locked container with no network, and the exit code decides if they passed. The models don't choose what happens next. A state machine does, and each step goes into a log that shows if anyone has edited it.
-
-Agents with nothing to do play pickleball. The rules are real and they keep score. Lyra, the researcher, isn't connected yet and is off duty all day.
-
-It isn't finished. Pull requests and security scans are still missing.
+The models don't choose what happens next. A state machine does, and each step goes into a log that shows if anyone has edited it. When agents have nothing to do, they play pickleball. They keep score.
 
 <samp>Rust, Tauri, Vue, TypeScript, Python, SQLite, Docker</samp>
 
-<br>
+<br><br>
 
-## Live
+<a href="https://peechinteractive.com">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/peech-dark.svg">
+  <img src="./assets/peech-light.svg" width="100%" alt="Peech. Say it out loud. A voice wave is drawn, and the answer is nice!">
+</picture>
+</a>
 
-<table>
-<tr>
-<td width="24%" valign="top">
-
-**[Peech](https://peechinteractive.com)**
-
-</td>
-<td valign="top">
-
-Students use it to practice speaking English out loud. That's the part people are scared of, so a try always counts and practice shouldn't feel like a test. I work on it with the Peech Interactive team.
+Students use [Peech](https://peechinteractive.com) to practice speaking English out loud. That's the part people are scared of, so a try always counts. I work on it with the Peech Interactive team.
 
 <samp>Laravel, Vue, TypeScript, Inertia, MySQL</samp>
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+<br><br>
 
-**[Sero Studio](https://seroq.vercel.app)**
+<a href="https://seroq.vercel.app">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sero-dark.svg">
+  <img src="./assets/sero-light.svg" width="100%" alt="Sero Studio. An envelope opens and a card with a heart rises out of it.">
+</picture>
+</a>
 
-</td>
-<td valign="top">
-
-My e-invitation studio, for weddings, debuts and anything else worth dressing up for. The envelope opens and the card comes out. There's no price list. You pay what you think it's worth.
+[Sero Studio](https://seroq.vercel.app) is my e-invitation studio, for weddings, debuts and anything else worth dressing up for. There's no price list. You pay what you think it's worth.
 
 <samp>Next.js, React, GSAP, Postgres</samp>
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+<br><br>
 
-**[NCMF Region&nbsp;10 DMS](https://ncmf-region10-dms.vercel.app/)**
+<a href="https://ncmf-region10-dms.vercel.app/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ncmf-dark.svg">
+  <img src="./assets/ncmf-light.svg" width="100%" alt="NCMF DMS. Three documents are drawn and each one is stamped filed.">
+</picture>
+</a>
 
-</td>
-<td valign="top">
-
-Document system for the National Commission on Muslim Filipinos in Northern Mindanao. Staff see their own division's files and whatever has been shared with them. The rule for that lives in one tested file, because a second copy would eventually disagree with the first.
+The [document system](https://ncmf-region10-dms.vercel.app/) for the National Commission on Muslim Filipinos, Region 10. Staff see their own division's files and whatever has been shared with them, and the system remembers who did what.
 
 <samp>Next.js, React, TypeScript, Supabase, Redis</samp>
 
-</td>
-</tr>
-</table>
+<br><br>
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hi-dark.svg">
+  <img src="./assets/hi-light.svg" width="100%" alt="Say hi. I'm open to work. An arrow points to the links below.">
+</picture>
 
-## Work with me
-
-I mostly write TypeScript, with Vue or React in front and Laravel or Next.js behind. I like Python too. I'm open to work, freelance or otherwise.
-
-[Portfolio](https://everyonehatesralph.github.io/prtfol/) &nbsp;/&nbsp; [Facebook](https://www.facebook.com/ralphofficiallll) &nbsp;/&nbsp; [Instagram](https://www.instagram.com/ralphofficiallll)
+### [Portfolio](https://everyonehatesralph.github.io/prtfol/) &nbsp;/&nbsp; [Facebook](https://www.facebook.com/ralphofficiallll) &nbsp;/&nbsp; [Instagram](https://www.instagram.com/ralphofficiallll)
