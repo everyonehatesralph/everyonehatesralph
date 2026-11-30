@@ -1,103 +1,117 @@
 <div align="center">
 
-<!-- Animated header banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Ralph%20%Joshua&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Python%20Enjoyer%20%7C%20Building%20the%20Internet&descAlignY=58&descSize=16&animation=fadeIn" />
-
-<!-- Typing animation -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=I+build+things+that+actually+work.;TypeScript+is+my+love+language.;Clean+code.+Sharp+interfaces.+Real+results.;Available+for+freelance+%26+collab+%F0%9F%9A%80" alt="Typing SVG" /></a>
+<img src="./assets/hero.svg" width="100%" alt="Ralph Joshua, Full-Stack Developer. A pixel-art office at night where AI agents type at their desks while Ralph walks past with a sheep." />
 
 <br/><br/>
 
-<!-- Status badges -->
-![Status](https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-00d26a?style=for-the-badge&labelColor=0d1117)
-![Focus](https://img.shields.io/badge/FOCUS-WEB%20%2B%20UI%2FUX-a78bfa?style=for-the-badge&labelColor=0d1117)
-![Location](https://img.shields.io/badge/📍-PHILIPPINES-38bdf8?style=for-the-badge&labelColor=0d1117)
+![Open to work](https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-7fffb0?style=for-the-badge&labelColor=1a1420)
+![Focus](https://img.shields.io/badge/FOCUS-WEB%20%2B%20UI%2FUX%20%2B%20AI%20AGENTS-ff8cc6?style=for-the-badge&labelColor=1a1420)
+![Location](https://img.shields.io/badge/BASE-PHILIPPINES-4fd8ff?style=for-the-badge&labelColor=1a1420)
 
 </div>
-
----
-
-## Who Am I?
 
 ```ts
 const ralph = {
-  role:       "Full-Stack Developer",
-  languages:  ["TypeScript", "JavaScript", "HTML", "CSS", "Python", "React"],
-  strengths:  ["Web Apps", "UI/UX", "Clean Architecture", "Fast Delivery"],
-  currently:  "Building production-grade web experiences",
-  available:  true,  // 👈 hire me
+  role:      "Full-Stack Developer",
+  builds:    ["web apps", "design systems", "desktop tools", "AI agent workflows"],
+  everyday:  ["TypeScript", "React", "Next.js", "Vue", "Laravel", "Python"],
+  currently: "building an office where AI agents do the work and I sign it off",
+  available: true, // hire me
 };
 ```
 
-I don't just write code — I build experiences that clients **remember** and users **love**.  
-Fast. Scalable. Maintainable. That's the standard.
-
----
-
-## Tech Stack
-
-<div align="center">
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-0052CC?style=for-the-badge&logo=swagger&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-</div>
-
----
-
-## Featured Projects
-
-### [NCMF Region 10 DMS](https://ncmf-region10-dms.vercel.app/)
-> Document Management System for NCMF Region 10. Built with Next.js, TypeScript, Python automation, Supabase, and Vercel. Designed for reliability, speed, and seamless user experience.
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=everyonehatesralph&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&title_color=a78bfa&icon_color=38bdf8&text_color=ffffff" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=everyonehatesralph&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=ffffff" />
+I work on products from first screen to production: an English-speaking platform, a government document system and a cinematic invitation studio. Now I'm building a desktop office run by AI agents.
 
 <br/>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=everyonehatesralph&theme=tokyonight&hide_border=true&background=0d1117&stroke=a78bfa&ring=a78bfa&fire=f97316&currStreakLabel=ffffff&sideLabels=ffffff&dates=888888)
+## Quest Log
 
-</div>
+### AI Office &nbsp;`in progress`
 
----
+<p><img src="./assets/ai-office.svg" width="100%" alt="Animated pipeline: Orion plans, Nova builds, tests fail in Docker and go back to Nova, tests pass, Atlas does QA, Vega reviews, Ralph approves, and the quest is merged." /></p>
 
-## Work With Me
+A local-first desktop app that runs AI coding agents as a software team. I give it a quest. The agents plan, build, test and review it on a real repository, and nothing merges until I approve it.
 
-> Got a project? A product? An idea that needs to come alive on the web?  
-> Let's build something worth shipping.
+<details>
+<summary><b>How the automation works</b></summary>
+<br/>
+
+| Step | Who | What happens |
+|:--|:--|:--|
+| **Plan** | Orion (Codex) | Analyses the repository and writes the plan. I can require my approval before any code is written. |
+| **Build** | Nova (Claude Code) | Implements it in the quest's own git worktree, so my branch stays untouched. |
+| **Test** | Docker | Runs the tests in a locked-down container: no network, read-only code. The exit code decides. |
+| **Fix** | Nova | A failed run goes back with its evidence, gets fixed, and is tested again within a limit. |
+| **QA and review** | Atlas and Vega (Codex) | Read-only checks by agents that did not write the code. Blocking defects go back to Nova. |
+| **Gate** | The app | Computes eight quality gates. A failing gate blocks the quest, and gates I have not built yet need my waiver. |
+| **Merge** | Me | I see every line, then approve. It lands as one commit of exactly what was tested. |
+
+A **deterministic state machine in Rust** decides every step. Model output is only ever an input to it, and every transition goes into a hash-chained audit log.
+
+The office itself is a live pixel-art scene: working agents sit at their desks, and off-duty ones play pickleball, swim or get food. The cast in the banners above comes from it. Lyra, the researcher, is asleep because that agent is not connected yet.
+
+</details>
+
+`Rust` `Tauri 2` `Vue 3` `TypeScript` `Python` `SQLite` `Docker` `PixiJS`
+
+<br/>
+
+### [Peech](https://peechinteractive.com) &nbsp;`live`
+
+<a href="https://peechinteractive.com"><img src="./assets/peech.svg" width="100%" alt="Peech. Find the confidence to speak. A student talks, a sound wave moves, and the app answers Nice!" /></a>
+
+An English-speaking platform for students, built with the Peech Interactive team. Placement tests find a learner's level, then lessons move from listening to the hard part: speaking out loud, in guided, dialogue and AI practice. Teachers and schools follow the progress.
+
+`Laravel 12` `Vue 3` `TypeScript` `Inertia` `Tailwind 4` `MySQL`
+
+<br/>
+
+### [Sero Studio](https://seroq.vercel.app) &nbsp;`live`
+
+<a href="https://seroq.vercel.app"><img src="./assets/sero-studio.svg" width="100%" alt="Sero Studio. Cinematic invitations. An envelope opens and a card rises out while petals fall." /></a>
+
+My e-invitation studio. Weddings, debuts, birthdays and any other celebration become interactive invitations with envelope openings and motion. The site has live demos, an inquiry form and a private studio inbox.
+
+`Next.js 16` `React 19` `GSAP` `Tailwind 4` `Postgres` `Drizzle`
+
+<br/>
+
+### [NCMF Region 10 DMS](https://ncmf-region10-dms.vercel.app/) &nbsp;`live`
+
+<a href="https://ncmf-region10-dms.vercel.app/"><img src="./assets/ncmf-dms.svg" width="100%" alt="NCMF R10 DMS. Every file accounted for. Documents drop into division folders and are checked off." /></a>
+
+A document management system for a Philippine government office. Staff see their own division's files and what is shared with them, enforced on the server. It has sensitivity levels, approvals, quotas, trash with restore, and an audit log.
+
+`Next.js 16` `React 19` `TypeScript` `Supabase` `Upstash Redis` `Vercel`
+
+<br/>
+
+## Inventory
+
+<p><img src="./assets/stack.svg" width="100%" alt="Front: TypeScript, React, Next.js, Vue. Style: Tailwind, GSAP, HTML, CSS. Back: Python, Node.js, Laravel, Rust. Data: Supabase, Postgres, MySQL, SQLite. Ship: Docker, Vercel, Tauri, Git." /></p>
+
+<br/><br/>
+
+## Streak
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/🌐%20Portfolio-View%20My%20Work-a78bfa?style=for-the-badge&labelColor=0d1117)](https://everyonehatesralph.github.io/prtfol/)
-[![GitHub](https://img.shields.io/badge/GitHub-everyonehatesralph-white?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/everyonehatesralph)
+<img src="https://streak-stats.demolab.com?user=everyonehatesralph&hide_border=true&background=1a1420&stroke=3b2f42&ring=ff4fa3&fire=f2b84b&currStreakNum=f7f1e3&sideNums=f7f1e3&currStreakLabel=ff8cc6&sideLabels=4fd8ff&dates=a39390" alt="GitHub contribution streak" />
 
-</div>
+<br/><br/>
 
----
+## Got a quest for me?
 
-<div align="center">
+A product, a fix, or an idea that needs to exist on the web. Send it over.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" />
+<a href="https://everyonehatesralph.github.io/prtfol/"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>
+&nbsp;
+<a href="https://www.facebook.com/ralphofficiallll"><img src="./assets/btn-facebook.svg" height="44" alt="Facebook" /></a>
+&nbsp;
+<a href="https://www.instagram.com/ralphofficiallll"><img src="./assets/btn-instagram.svg" height="44" alt="Instagram" /></a>
 
-*"Ship it. Iterate. Dominate."*
+<br/><br/>
+
+<img src="./assets/footer.svg" width="100%" alt="A pixel sheep walks home past a city at night." />
 
 </div>
