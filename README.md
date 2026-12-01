@@ -33,12 +33,6 @@ I also run [Sero Studio](#sero-studio), my little e-invitation business.
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svc-4-dark.svg"><img src="./assets/svc-4-light.svg" width="150" alt="Full stack"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svc-5-dark.svg"><img src="./assets/svc-5-light.svg" width="150" alt="AI workflows"></picture>
 
-**Websites** and landing pages that work well on phones, like [Sero Studio](#sero-studio)<br>
-**Web apps** for staff and customers, like [QYOU](#qyou) and [NCMF DMS](#ncmf-region-10-dms)<br>
-**Interfaces** with design systems, motion and dark mode, like [Peech](#peech)<br>
-**Full stack:** the database, API, email and deployment behind any of those<br>
-**AI workflows** that stop for a person to approve them, like [AI Office](#ai-office)
-
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg"><img src="./assets/divider-light.svg" width="220" alt=""></picture>
@@ -96,7 +90,7 @@ The envelope opens, the card comes out, and I build the whole thing for you.
 <a href="https://qyou-iota.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/qyou-dark.svg"><img src="./assets/qyou-light.svg" width="360" alt="Don't queue. Just Qyou. A QR code is scanned, a phone orders, and ticket 07 comes out."></picture></a>
 
 QR table ordering for restaurants. Guests scan the code on their table, order from their own phone,<br>
-and get notified when the food is ready. [Visit the site](https://qyou-iota.vercel.app) &nbsp;/&nbsp; [See the code](https://github.com/everyonehatesralph/Qyou)
+and get notified when the food is ready. [Visit the site](https://qyou-iota.vercel.app)
 
 **Frontend:** a phone-first menu and order tracker, a kitchen screen, and a scroll-driven landing page with motion<br>
 **Backend:** an order API that keeps guests, staff and the kitchen in step
