@@ -47,9 +47,10 @@ My e-invitation studio, for weddings, debuts and other celebrations. [Visit the 
 
 <a href="https://peechinteractive.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/peech-dark.svg"><img src="./assets/peech-light.svg" width="440" alt="Say it out loud. A voice wave is drawn, and the answer is nice!"></picture></a>
 
-A platform where students practice speaking English out loud. I work on the frontend with the Peech Interactive team. [Visit the site](https://peechinteractive.com)
+A platform where students practice speaking English out loud, made by the Peech Interactive team. [Visit the site](https://peechinteractive.com)
 
-- **My part:** the lesson player, learning path, landing page, and student, teacher and admin screens
+- **My role:** web frontend engineer, developer, architect and designer
+- **What I work on:** the lesson player, learning path, landing page, and student, teacher and admin screens
 - **The hard bit:** speaking aloud is scary, so every slide has one obvious next step and a try always counts
 
 <details>
@@ -75,6 +76,7 @@ A platform where students practice speaking English out loud. I work on the fron
 
 The document system for the National Commission on Muslim Filipinos in Northern Mindanao. [Visit the site](https://ncmf-region10-dms.vercel.app/)
 
+- **My role:** full-stack developer
 - **Frontend:** a two-pane folder browser, in-app previews, five calendar views, and English, Filipino and Bisaya
 - **Backend:** access by division, approvals, notifications and an audit log of who did what and when
 
