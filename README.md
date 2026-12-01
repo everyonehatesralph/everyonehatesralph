@@ -1,71 +1,146 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-light.svg" width="100%" alt="Everyone hates Ralph. A red pen crosses out hates and writes hires. Full-stack developer in the Philippines.">
+  <img src="./assets/hero-light.svg" width="560" alt="Everyone hates Ralph. A pen crosses out hates and writes hires. Frontend engineer.">
 </picture>
 
-<br><br>
+I'm Ralph Joshua, a frontend engineer in the Philippines. I build the part of your product that people see and use. When it needs a backend, I build that too.
 
-I'm Ralph Joshua, a student and full-stack developer. People learn English, file government documents and get invited to weddings with things I've helped build. Right now I'm building an office for AI agents.
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ai-office-dark.svg">
-  <img src="./assets/ai-office-light.svg" width="100%" alt="AI Office. Orion plans, Nova builds, tests in Docker fail, Nova fixes them, they pass, Atlas and Vega review, Ralph signs, and it merges.">
-</picture>
+**Open for freelance work.** &nbsp;[Email](mailto:seromines.ralphjoshuaa@gmail.com) &nbsp;/&nbsp; [Portfolio](https://everyonehatesralph.github.io/prtfol/) &nbsp;/&nbsp; [Facebook](https://www.facebook.com/ralphofficiallll) &nbsp;/&nbsp; [Instagram](https://www.instagram.com/ralphofficiallll)
 
 <br>
 
-I give my agents a task on a real repository. Codex plans it, Claude Code writes it, Docker runs the tests with no network, and Codex reviews what Claude wrote. Nothing merges until I've read it and signed.
+### What I can build for you
 
-The models don't choose what happens next. A state machine does, and each step goes into a log that shows if anyone has edited it. When agents have nothing to do, they play pickleball. They keep score.
+- **Websites:** landing pages and marketing sites that work well on phones, like [Sero Studio](#sero-studio)
+- **Web apps:** dashboards and portals with sign-in, roles and file handling, like [NCMF DMS](#ncmf-region-10-dms)
+- **Interfaces:** design systems, motion, dark mode and accessible components, like [Peech](#peech)
+- **Full stack:** the database, API, email and deployment behind any of those
+- **AI workflows:** agents that do the work and stop for a person to approve it, like [AI Office](#ai-office)
 
-<samp>Rust, Tauri, Vue, TypeScript, Python, SQLite, Docker</samp>
+<br>
 
-<br><br>
+### Sero Studio
 
-<a href="https://peechinteractive.com">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/peech-dark.svg">
-  <img src="./assets/peech-light.svg" width="100%" alt="Peech. Say it out loud. A voice wave is drawn, and the answer is nice!">
-</picture>
-</a>
+<a href="https://seroq.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sero-dark.svg"><img src="./assets/sero-light.svg" width="320" alt="An envelope opens and a card with a heart rises out of it."></picture></a>
 
-Students use [Peech](https://peechinteractive.com) to practice speaking English out loud. That's the part people are scared of, so a try always counts. I work on it with the Peech Interactive team.
+My e-invitation studio, for weddings, debuts and other celebrations. [Visit the site](https://seroq.vercel.app)
 
-<samp>Laravel, Vue, TypeScript, Inertia, MySQL</samp>
+- **Frontend:** scroll-driven motion, light and dark themes, and hero artwork cropped for phones
+- **Backend:** an inquiry form that saves to Postgres and a private inbox to read it in
 
-<br><br>
+<details>
+<summary>More details</summary>
+<br>
 
-<a href="https://seroq.vercel.app">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sero-dark.svg">
-  <img src="./assets/sero-light.svg" width="100%" alt="Sero Studio. An envelope opens and a card with a heart rises out of it.">
-</picture>
-</a>
+- Live wedding and debut invitations that clients can open and try
+- Motion built with GSAP, with a calmer version for people who ask for less movement
+- Inquiries are rate limited, and sending twice never creates a duplicate
+- Each inquiry gets a reference number
 
-[Sero Studio](https://seroq.vercel.app) is my e-invitation studio, for weddings, debuts and anything else worth dressing up for. There's no price list. You pay what you think it's worth.
+`Next.js 16` `React 19` `TypeScript` `Tailwind 4` `GSAP` `Postgres` `Drizzle` `Vercel`
 
-<samp>Next.js, React, GSAP, Postgres</samp>
+</details>
 
-<br><br>
+<br>
 
-<a href="https://ncmf-region10-dms.vercel.app/">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ncmf-dark.svg">
-  <img src="./assets/ncmf-light.svg" width="100%" alt="NCMF DMS. Three documents are drawn and each one is stamped filed.">
-</picture>
-</a>
+### Peech
 
-The [document system](https://ncmf-region10-dms.vercel.app/) for the National Commission on Muslim Filipinos, Region 10. Staff see their own division's files and whatever has been shared with them, and the system remembers who did what.
+<a href="https://peechinteractive.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/peech-dark.svg"><img src="./assets/peech-light.svg" width="440" alt="Say it out loud. A voice wave is drawn, and the answer is nice!"></picture></a>
 
-<samp>Next.js, React, TypeScript, Supabase, Redis</samp>
+A platform where students practice speaking English out loud. I work on the frontend with the Peech Interactive team. [Visit the site](https://peechinteractive.com)
 
-<br><br>
+- **My part:** the lesson player, learning path, landing page, and student, teacher and admin screens
+- **The hard bit:** speaking aloud is scary, so every slide has one obvious next step and a try always counts
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hi-dark.svg">
-  <img src="./assets/hi-light.svg" width="100%" alt="Say hi. I'm open to work. An arrow points to the links below.">
-</picture>
+<details>
+<summary>More details</summary>
+<br>
 
-### [Portfolio](https://everyonehatesralph.github.io/prtfol/) &nbsp;/&nbsp; [Facebook](https://www.facebook.com/ralphofficiallll) &nbsp;/&nbsp; [Instagram](https://www.instagram.com/ralphofficiallll)
+- Lessons move from listening to speaking, dialogue and AI conversation practice
+- Live audio waveform with recording and playback
+- Placement tests, pronunciation quizzes and skill tests
+- Class rosters, progress and analytics for teachers and schools
+- A lesson editor for the people who write the curriculum
+- Light and dark themes, keyboard shortcuts, large touch targets and reduced motion, aiming for WCAG 2.1 AA
+
+`Vue 3` `TypeScript` `Inertia` `Tailwind 4` `GSAP` `Laravel 12` `MySQL`
+
+</details>
+
+<br>
+
+### NCMF Region 10 DMS
+
+<a href="https://ncmf-region10-dms.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ncmf-dark.svg"><img src="./assets/ncmf-light.svg" width="420" alt="Three documents are drawn and each one is stamped filed."></picture></a>
+
+The document system for the National Commission on Muslim Filipinos in Northern Mindanao. [Visit the site](https://ncmf-region10-dms.vercel.app/)
+
+- **Frontend:** a two-pane folder browser, in-app previews, five calendar views, and English, Filipino and Bisaya
+- **Backend:** access by division, approvals, notifications and an audit log of who did what and when
+
+<details>
+<summary>More details</summary>
+<br>
+
+- Upload files up to 100 MB or whole folders, with duplicates detected
+- Previews for PDF, images, video, audio, CSV and text
+- File locking, versions, sharing with named people, and trash with restore
+- Four sensitivity levels, upload quotas and an approval queue
+- Staff directory where each person chooses which numbers are visible
+- Who is online, guided tours, dark mode, and layouts that work on phones
+- Google sign-in with an emailed code, and accounts only by approval
+
+`Next.js 16` `React 19` `TypeScript` `Tailwind 4` `Supabase` `Upstash Redis` `Vercel`
+
+</details>
+
+<br>
+
+### AI Office
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ai-office-dark.svg"><img src="./assets/ai-office-light.svg" width="560" alt="Orion plans, Nova builds, tests in Docker fail, Nova fixes them, they pass, Atlas and Vega review, Ralph signs, and it merges."></picture>
+
+A desktop app, also called Headquarterz, where AI agents work as a software team on a real repository. Nothing merges until I approve it. Still being built.
+
+- **Frontend:** a quest board, approval center and settings, plus a live pixel-art office where you can watch the agents
+- **Automation:** agents plan, build, test, fix and review, and a state machine decides each step
+
+<details>
+<summary>How the automation works</summary>
+<br>
+
+| Step | Who | What happens |
+|:--|:--|:--|
+| Plan | Orion (Codex) | Reads the repository and writes a plan, which I can require to approve first |
+| Build | Nova (Claude Code) | Writes the code in its own git worktree, so my branch stays untouched |
+| Test | Docker | Runs the tests with no network and read-only code. The exit code decides |
+| Fix | Nova | Gets the failed run and tries again, up to a limit |
+| Review | Atlas and Vega (Codex) | Read-only QA and code review. The agent that wrote the code never reviews it |
+| Gates | The app | Checks quality gates. Anything that fails or isn't built yet blocks, unless I waive the unbuilt ones |
+| Approve | Me | I see every line, then approve or send it back |
+| Merge | The app | One commit of exactly what was tested. Nothing is ever pushed |
+
+- Every step goes into a log that shows if anyone has edited it
+- Agents run without a shell, behind a command allowlist, and secrets are removed from their output
+- The office follows real status, with day and night from the clock and working agents at their desks
+- Off duty, they play pickleball, basketball and putting by the real rules
+- Not built yet: pull requests, security scans, and the research agent's connection
+
+`Vue 3` `TypeScript` `PixiJS` `Tauri 2` `Rust` `Python` `SQLite` `Docker`
+
+</details>
+
+<br>
+
+### What I work with
+
+**Mostly:** TypeScript, React, Next.js, Vue, HTML, CSS, Tailwind, GSAP<br>
+**Also:** Laravel, Python, Postgres, MySQL, Supabase, Docker, Vercel, Git
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hi-dark.svg"><img src="./assets/hi-light.svg" width="400" alt="Got something to build? An arrow points to the links below."></picture>
+
+Tell me what it is and who it's for. We agree on scope and schedule before I start, and you see a preview before it launches.
+
+[seromines.ralphjoshuaa@gmail.com](mailto:seromines.ralphjoshuaa@gmail.com) &nbsp;/&nbsp; [Portfolio](https://everyonehatesralph.github.io/prtfol/) &nbsp;/&nbsp; [Facebook](https://www.facebook.com/ralphofficiallll) &nbsp;/&nbsp; [Instagram](https://www.instagram.com/ralphofficiallll)
