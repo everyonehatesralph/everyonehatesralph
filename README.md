@@ -1,21 +1,47 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-light.svg" width="560" alt="Everyone hates Ralph. A pen crosses out hates and writes hires. Frontend engineer.">
-</picture>
+<div align="center">
 
-I'm Ralph Joshua, a frontend engineer in the Philippines. I build the part of your product that people see and use. When it needs a backend, I build that too.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="512" alt="Everyone hates Ralph. A pen crosses out hates and writes hires. Frontend engineer."></picture>
 
-**Open for freelance work.** &nbsp;[Email](mailto:seromines.ralphjoshuaa@gmail.com) &nbsp;/&nbsp; [Portfolio](https://everyonehatesralph.github.io/prtfol/) &nbsp;/&nbsp; [Facebook](https://www.facebook.com/ralphofficiallll) &nbsp;/&nbsp; [Instagram](https://www.instagram.com/ralphofficiallll)
+I'm Ralph Joshua, a frontend engineer in the Philippines.<br>
+I build the part of your product that people see and use. When it needs a backend, I build that too.
+
+**Open for freelance work**<br>
+[Email](mailto:seromines.ralphjoshuaa@gmail.com) &nbsp;/&nbsp; [Portfolio](https://everyonehatesralph.github.io/prtfol/) &nbsp;/&nbsp; [Facebook](https://www.facebook.com/ralphofficiallll) &nbsp;/&nbsp; [Instagram](https://www.instagram.com/ralphofficiallll)
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-1-dark.svg"><img src="./assets/stat-1-light.svg" width="168" alt="1,112 contributions in the last year"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-2-dark.svg"><img src="./assets/stat-2-light.svg" width="168" alt="570 commits on Peech"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-3-dark.svg"><img src="./assets/stat-3-light.svg" width="168" alt="156 commits on NCMF DMS"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stat-4-dark.svg"><img src="./assets/stat-4-light.svg" width="168" alt="3 products live now"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/year-dark.svg"><img src="./assets/year-light.svg" width="560" alt="Contributions per week from December 2025 to December 2026. 1,112 in total, 143 in the busiest week."></picture>
+
+<sub>Counted on 1 December 2026</sub>
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg"><img src="./assets/divider-light.svg" width="220" alt=""></picture>
 
 <br>
 
 ### What I can build for you
 
-- **Websites:** landing pages and marketing sites that work well on phones, like [Sero Studio](#sero-studio)
-- **Web apps:** dashboards and portals with sign-in, roles and file handling, like [NCMF DMS](#ncmf-region-10-dms)
-- **Interfaces:** design systems, motion, dark mode and accessible components, like [Peech](#peech)
-- **Full stack:** the database, API, email and deployment behind any of those
-- **AI workflows:** agents that do the work and stop for a person to approve it, like [AI Office](#ai-office)
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svc-1-dark.svg"><img src="./assets/svc-1-light.svg" width="150" alt="Websites"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svc-2-dark.svg"><img src="./assets/svc-2-light.svg" width="150" alt="Web apps"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svc-3-dark.svg"><img src="./assets/svc-3-light.svg" width="150" alt="Interfaces"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svc-4-dark.svg"><img src="./assets/svc-4-light.svg" width="150" alt="Full stack"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svc-5-dark.svg"><img src="./assets/svc-5-light.svg" width="150" alt="AI workflows"></picture>
+
+**Websites** and landing pages that work well on phones, like [Sero Studio](#sero-studio)<br>
+**Web apps** with sign-in, roles and file handling, like [NCMF DMS](#ncmf-region-10-dms)<br>
+**Interfaces** with design systems, motion and dark mode, like [Peech](#peech)<br>
+**Full stack:** the database, API, email and deployment behind any of those<br>
+**AI workflows** that stop for a person to approve them, like [AI Office](#ai-office)
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg"><img src="./assets/divider-light.svg" width="220" alt=""></picture>
 
 <br>
 
@@ -25,12 +51,14 @@ I'm Ralph Joshua, a frontend engineer in the Philippines. I build the part of yo
 
 My e-invitation studio, for weddings, debuts and other celebrations. [Visit the site](https://seroq.vercel.app)
 
-- **Frontend:** scroll-driven motion, light and dark themes, and hero artwork cropped for phones
-- **Backend:** an inquiry form that saves to Postgres and a private inbox to read it in
+**Frontend:** scroll-driven motion, light and dark themes, and hero artwork cropped for phones<br>
+**Backend:** an inquiry form that saves to Postgres and a private inbox to read it in
 
 <details>
 <summary>More details</summary>
 <br>
+
+<div align="left">
 
 - Live wedding and debut invitations that clients can open and try
 - Motion built with GSAP, with a calmer version for people who ask for less movement
@@ -39,7 +67,12 @@ My e-invitation studio, for weddings, debuts and other celebrations. [Visit the 
 
 `Next.js 16` `React 19` `TypeScript` `Tailwind 4` `GSAP` `Postgres` `Drizzle` `Vercel`
 
+</div>
 </details>
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg"><img src="./assets/divider-light.svg" width="220" alt=""></picture>
 
 <br>
 
@@ -49,13 +82,16 @@ My e-invitation studio, for weddings, debuts and other celebrations. [Visit the 
 
 A platform where students practice speaking English out loud, made by the Peech Interactive team. [Visit the site](https://peechinteractive.com)
 
-- **My role:** web frontend engineer, developer, architect and designer
-- **What I work on:** the lesson player, learning path, landing page, and student, teacher and admin screens
-- **The hard bit:** speaking aloud is scary, so every slide has one obvious next step and a try always counts
+**Web frontend engineer, developer, architect and designer**
+
+**What I work on:** the lesson player, learning path, landing page, and student, teacher and admin screens<br>
+**The hard bit:** speaking aloud is scary, so every slide has one obvious next step and a try always counts
 
 <details>
 <summary>More details</summary>
 <br>
+
+<div align="left">
 
 - Lessons move from listening to speaking, dialogue and AI conversation practice
 - Live audio waveform with recording and playback
@@ -63,10 +99,16 @@ A platform where students practice speaking English out loud, made by the Peech 
 - Class rosters, progress and analytics for teachers and schools
 - A lesson editor for the people who write the curriculum
 - Light and dark themes, keyboard shortcuts, large touch targets and reduced motion, aiming for WCAG 2.1 AA
+- 523 of my 570 commits touch the frontend
 
 `Vue 3` `TypeScript` `Inertia` `Tailwind 4` `GSAP` `Laravel 12` `MySQL`
 
+</div>
 </details>
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg"><img src="./assets/divider-light.svg" width="220" alt=""></picture>
 
 <br>
 
@@ -76,13 +118,16 @@ A platform where students practice speaking English out loud, made by the Peech 
 
 The document system for the National Commission on Muslim Filipinos in Northern Mindanao. [Visit the site](https://ncmf-region10-dms.vercel.app/)
 
-- **My role:** full-stack developer
-- **Frontend:** a two-pane folder browser, in-app previews, five calendar views, and English, Filipino and Bisaya
-- **Backend:** access by division, approvals, notifications and an audit log of who did what and when
+**Full-stack developer**
+
+**Frontend:** a two-pane folder browser, in-app previews, five calendar views, and English, Filipino and Bisaya<br>
+**Backend:** access by division, approvals, notifications and an audit log of who did what and when
 
 <details>
 <summary>More details</summary>
 <br>
+
+<div align="left">
 
 - Upload files up to 100 MB or whole folders, with duplicates detected
 - Previews for PDF, images, video, audio, CSV and text
@@ -94,7 +139,12 @@ The document system for the National Commission on Muslim Filipinos in Northern 
 
 `Next.js 16` `React 19` `TypeScript` `Tailwind 4` `Supabase` `Upstash Redis` `Vercel`
 
+</div>
 </details>
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg"><img src="./assets/divider-light.svg" width="220" alt=""></picture>
 
 <br>
 
@@ -102,14 +152,17 @@ The document system for the National Commission on Muslim Filipinos in Northern 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ai-office-dark.svg"><img src="./assets/ai-office-light.svg" width="560" alt="Orion plans, Nova builds, tests in Docker fail, Nova fixes them, they pass, Atlas and Vega review, Ralph signs, and it merges."></picture>
 
-A desktop app, also called Headquarterz, where AI agents work as a software team on a real repository. Nothing merges until I approve it. Still being built.
+A desktop app, also called Headquarterz, where AI agents work as a software team on a real repository.<br>
+Nothing merges until I approve it. Still being built.
 
-- **Frontend:** a quest board, approval center and settings, plus a live pixel-art office where you can watch the agents
-- **Automation:** agents plan, build, test, fix and review, and a state machine decides each step
+**Frontend:** a quest board, approval center and settings, plus a live pixel-art office where you can watch the agents<br>
+**Automation:** agents plan, build, test, fix and review, and a state machine decides each step
 
 <details>
 <summary>How the automation works</summary>
 <br>
+
+<div align="left">
 
 | Step | Who | What happens |
 |:--|:--|:--|
@@ -125,24 +178,44 @@ A desktop app, also called Headquarterz, where AI agents work as a software team
 - Every step goes into a log that shows if anyone has edited it
 - Agents run without a shell, behind a command allowlist, and secrets are removed from their output
 - The office follows real status, with day and night from the clock and working agents at their desks
-- Off duty, they play pickleball, basketball and putting by the real rules
 - Not built yet: pull requests, security scans, and the research agent's connection
 
 `Vue 3` `TypeScript` `PixiJS` `Tauri 2` `Rust` `Python` `SQLite` `Docker`
 
+</div>
 </details>
 
 <br>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/rally-dark.svg"><img src="./assets/rally-light.svg" width="340" alt="Two agents, Nova and Vega, play pickleball and keep score with tally marks."></picture>
+
+<sub>Off duty, the agents play pickleball by the real rules.</sub>
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg"><img src="./assets/divider-light.svg" width="220" alt=""></picture>
+
+<br>
+
 ### What I work with
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img src="./assets/stack-light.svg" width="560" alt="TypeScript, React, Next.js, Vue, Tailwind, GSAP, HTML, CSS, Laravel, Python, Postgres, Supabase and Docker."></picture>
 
 **Mostly:** TypeScript, React, Next.js, Vue, HTML, CSS, Tailwind, GSAP<br>
 **Also:** Laravel, Python, Postgres, MySQL, Supabase, Docker, Vercel, Git
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hi-dark.svg"><img src="./assets/hi-light.svg" width="400" alt="Got something to build? An arrow points to the links below."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg"><img src="./assets/divider-light.svg" width="220" alt=""></picture>
 
-Tell me what it is and who it's for. We agree on scope and schedule before I start, and you see a preview before it launches.
+<br>
 
-[seromines.ralphjoshuaa@gmail.com](mailto:seromines.ralphjoshuaa@gmail.com) &nbsp;/&nbsp; [Portfolio](https://everyonehatesralph.github.io/prtfol/) &nbsp;/&nbsp; [Facebook](https://www.facebook.com/ralphofficiallll) &nbsp;/&nbsp; [Instagram](https://www.instagram.com/ralphofficiallll)
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hi-dark.svg"><img src="./assets/hi-light.svg" width="324" alt="Got something to build? An arrow points to the links below."></picture>
+
+Tell me what it is and who it's for.<br>
+We agree on scope and schedule before I start, and you see a preview before it launches.
+
+[seromines.ralphjoshuaa@gmail.com](mailto:seromines.ralphjoshuaa@gmail.com)<br>
+[Portfolio](https://everyonehatesralph.github.io/prtfol/) &nbsp;/&nbsp; [Facebook](https://www.facebook.com/ralphofficiallll) &nbsp;/&nbsp; [Instagram](https://www.instagram.com/ralphofficiallll)
+
+</div>
