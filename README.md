@@ -5,53 +5,22 @@
 I'm Ralph Joshua, a frontend engineer in the Philippines.<br>
 I build the part of your product that people see and use. When it needs a backend, I build that too.
 
-I also run [Sero Studio](#sero-studio), my little e-invitation business.
+I also run [Sero Studio](https://seroq.vercel.app), my little e-invitation business.
 
 **Open for freelance work**<br>
 [Email](mailto:seromines.ralphjoshuaa@gmail.com) &nbsp;/&nbsp; [Portfolio](https://everyonehatesralph.github.io/prtfol/) &nbsp;/&nbsp; [Facebook](https://www.facebook.com/ralphofficiallll) &nbsp;/&nbsp; [Instagram](https://www.instagram.com/ralphofficiallll)
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-a-dark.svg"><img src="./assets/stats-a-light.svg" width="336" alt="1,112 contributions in the last year, 570 commits on Peech"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-b-dark.svg"><img src="./assets/stats-b-light.svg" width="336" alt="156 commits on NCMF DMS, 3 products live now"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/year-dark.svg"><img src="./assets/year-light.svg" width="560" alt="Contributions per week from December 2025 to December 2026. 1,112 in total, 143 in the busiest week."></picture>
-
-<sub>Counted on 1 December 2026</sub>
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg"><img src="./assets/divider-light.svg" width="220" alt=""></picture>
-
-<br>
-
-### What I can build for you
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svc-1-dark.svg"><img src="./assets/svc-1-light.svg" width="150" alt="Websites"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svc-2-dark.svg"><img src="./assets/svc-2-light.svg" width="150" alt="Web apps"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svc-3-dark.svg"><img src="./assets/svc-3-light.svg" width="150" alt="Interfaces"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svc-4-dark.svg"><img src="./assets/svc-4-light.svg" width="150" alt="Full stack"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svc-5-dark.svg"><img src="./assets/svc-5-light.svg" width="150" alt="AI workflows"></picture>
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg"><img src="./assets/divider-light.svg" width="220" alt=""></picture>
-
-<br>
-
-### Best recent projects
+## Featured projects
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-dark.svg"><img src="./assets/timeline-light.svg" width="560" alt="NCMF DMS in February, QYOU in May, Peech in June, Sero Studio in October, AI Office in November."></picture>
 
-<sub>When I started on each one, in 2026</sub>
+<sub>Five projects I built or worked on in 2026, by when I started each one</sub>
 
 <br><br>
 
-### Sero Studio
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-sero-dark.svg"><img src="./assets/tag-sero-light.svg" width="170" alt="My little business"></picture>
-
-<a href="https://seroq.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sero-dark.svg"><img src="./assets/sero-light.svg" width="320" alt="An envelope opens and a card with a heart rises out of it."></picture></a><a href="https://seroq.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/open-dark.svg"><img src="./assets/open-light.svg" width="120" alt="An open sign swings from a nail."></picture></a>
+<a href="https://seroq.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-sero-dark.svg"><img src="./assets/card-sero-light.svg" width="560" alt="Featured project 1: Sero Studio, my little business. Cinematic e-invitations for every celebration."></picture></a>
 
 I design and build e-invitations for weddings, debuts, birthdays and other celebrations.<br>
 The envelope opens, the card comes out, and I build the whole thing for you.
@@ -77,19 +46,11 @@ The envelope opens, the card comes out, and I build the whole thing for you.
 </div>
 </details>
 
-<br>
+<br><br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg"><img src="./assets/divider-light.svg" width="220" alt=""></picture>
+<a href="https://qyou-iota.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-qyou-dark.svg"><img src="./assets/card-qyou-light.svg" width="560" alt="Featured project 2: QYOU, a working prototype. QR table ordering for restaurants."></picture></a>
 
-<br>
-
-### QYOU
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-qyou-dark.svg"><img src="./assets/tag-qyou-light.svg" width="178" alt="Working prototype"></picture>
-
-<a href="https://qyou-iota.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/qyou-dark.svg"><img src="./assets/qyou-light.svg" width="360" alt="Don't queue. Just Qyou. A QR code is scanned, a phone orders, and ticket 07 comes out."></picture></a>
-
-QR table ordering for restaurants. Guests scan the code on their table, order from their own phone,<br>
+Guests scan the QR code on their table, order from their own phone,<br>
 and get notified when the food is ready. [Visit the site](https://qyou-iota.vercel.app)
 
 **Frontend:** a phone-first menu and order tracker, a kitchen screen, and a scroll-driven landing page with motion<br>
@@ -112,21 +73,13 @@ and get notified when the food is ready. [Visit the site](https://qyou-iota.verc
 </div>
 </details>
 
-<br>
+<br><br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg"><img src="./assets/divider-light.svg" width="220" alt=""></picture>
-
-<br>
-
-### Peech
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-peech-dark.svg"><img src="./assets/tag-peech-light.svg" width="59" alt="Live"></picture>
-
-<a href="https://peechinteractive.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/peech-dark.svg"><img src="./assets/peech-light.svg" width="440" alt="Say it out loud. A voice wave is drawn, and the answer is nice!"></picture></a>
+<a href="https://peechinteractive.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-peech-dark.svg"><img src="./assets/card-peech-light.svg" width="560" alt="Featured project 3: Peech, live. Speaking practice for English learners."></picture></a>
 
 A platform where students practice speaking English out loud, made by the Peech Interactive team. [Visit the site](https://peechinteractive.com)
 
-**Web frontend engineer, developer, architect and designer**
+**My role:** web frontend engineer, developer, architect and designer
 
 **What I work on:** the lesson player, learning path, landing page, and student, teacher and admin screens<br>
 **The hard bit:** speaking aloud is scary, so every slide has one obvious next step and a try always counts
@@ -150,21 +103,13 @@ A platform where students practice speaking English out loud, made by the Peech 
 </div>
 </details>
 
-<br>
+<br><br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg"><img src="./assets/divider-light.svg" width="220" alt=""></picture>
-
-<br>
-
-### NCMF Region 10 DMS
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-ncmf-dark.svg"><img src="./assets/tag-ncmf-light.svg" width="59" alt="Live"></picture>
-
-<a href="https://ncmf-region10-dms.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ncmf-dark.svg"><img src="./assets/ncmf-light.svg" width="420" alt="Three documents are drawn and each one is stamped filed."></picture></a>
+<a href="https://ncmf-region10-dms.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-ncmf-dark.svg"><img src="./assets/card-ncmf-light.svg" width="560" alt="Featured project 4: NCMF Region 10 DMS, live. Document management for a government office."></picture></a>
 
 The document system for the National Commission on Muslim Filipinos in Northern Mindanao. [Visit the site](https://ncmf-region10-dms.vercel.app/)
 
-**Full-stack developer**
+**My role:** full-stack developer
 
 **Frontend:** a two-pane folder browser, in-app previews, five calendar views, and English, Filipino and Bisaya<br>
 **Backend:** access by division, approvals, notifications and an audit log of who did what and when
@@ -188,17 +133,9 @@ The document system for the National Commission on Muslim Filipinos in Northern 
 </div>
 </details>
 
-<br>
+<br><br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg"><img src="./assets/divider-light.svg" width="220" alt=""></picture>
-
-<br>
-
-### AI Office
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-ai-dark.svg"><img src="./assets/tag-ai-light.svg" width="127" alt="Still building"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ai-office-dark.svg"><img src="./assets/ai-office-light.svg" width="560" alt="Orion plans, Nova builds, tests in Docker fail, Nova fixes them, they pass, Atlas and Vega review, Ralph signs, and it merges."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-ai-dark.svg"><img src="./assets/card-ai-light.svg" width="560" alt="Featured project 5: AI Office, still building. AI agents that work as a software team."></picture>
 
 A desktop app, also called Headquarterz, where AI agents work as a software team on a real repository.<br>
 Nothing merges until I approve it.
@@ -238,6 +175,35 @@ Nothing merges until I approve it.
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/rally-dark.svg"><img src="./assets/rally-light.svg" width="340" alt="Two agents, Nova and Vega, play pickleball and keep score with tally marks."></picture>
 
 <sub>Off duty, the agents play pickleball by the real rules.</sub>
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg"><img src="./assets/divider-light.svg" width="220" alt=""></picture>
+
+<br>
+
+### By the numbers
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-a-dark.svg"><img src="./assets/stats-a-light.svg" width="336" alt="1,112 contributions in the last year, 570 commits on Peech"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-b-dark.svg"><img src="./assets/stats-b-light.svg" width="336" alt="156 commits on NCMF DMS, 3 products live now"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/year-dark.svg"><img src="./assets/year-light.svg" width="560" alt="Contributions per week from December 2025 to December 2026. 1,112 in total, 143 in the busiest week."></picture>
+
+<sub>Counted on 1 December 2026</sub>
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg"><img src="./assets/divider-light.svg" width="220" alt=""></picture>
+
+<br>
+
+### What I can build for you
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svc-1-dark.svg"><img src="./assets/svc-1-light.svg" width="150" alt="Websites"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svc-2-dark.svg"><img src="./assets/svc-2-light.svg" width="150" alt="Web apps"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svc-3-dark.svg"><img src="./assets/svc-3-light.svg" width="150" alt="Interfaces"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svc-4-dark.svg"><img src="./assets/svc-4-light.svg" width="150" alt="Full stack"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/svc-5-dark.svg"><img src="./assets/svc-5-light.svg" width="150" alt="AI workflows"></picture>
 
 <br>
 
